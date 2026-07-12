@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-orange-50: #fff7ed;
+  --color-orange-100: #ffedd5;
+  --color-orange-500: #f97316;
+  --color-orange-600: #ea580c;
+  --color-orange-900: #7c2d12;
+  --font-sans: "Inter", sans-serif;
+  --font-manrope: "Manrope", sans-serif;
+}
+
+/* Custom CSS classes */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.fade-up {
+  opacity: 0;
+  animation: fadeUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    /* Source Quirk: translateY(20px; (originally missing closing parenthesis) */
+    /* Corrected to maintain the intended 20px upward motion with opacity transition: */
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    /* Source Quirk: translateY(0; (originally missing closing parenthesis) */
+    /* Corrected to maintain the intended upward motion: */
+    transform: translateY(0);
+  }
+}

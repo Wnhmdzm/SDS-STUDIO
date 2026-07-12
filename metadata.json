@@ -1,0 +1,6 @@
+{
+  "name": "SDS STUDIO - Ali Boss Enterprise",
+  "description": "Premium customizable foldable business stalls designed for markets, cafes, and pop-up events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
